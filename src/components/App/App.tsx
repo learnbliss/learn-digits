@@ -177,6 +177,90 @@ const syllablesWithY = [
     {target: "ЦЫ", example: "цы... Цыплёнок, Цыган"},
 ];
 
+const syllablesWithYe = [
+    {target: "БЕ", example: "бе... Белка, Берег"},
+    {target: "ВЕ", example: "ве... Ветер, Весна"},
+    {target: "ГЕ", example: "ге... Герой, Гепард"},
+    {target: "ДЕ", example: "де... День, Дерево"},
+    {target: "ЖЕ", example: "же... Железо, Желудь (Ж произносится твёрдо)"},
+    {target: "ЗЕ", example: "зе... Зебра, Зелень"},
+    {target: "КЕ", example: "ке... Кепка, Кедр"},
+    {target: "ЛЕ", example: "ле... Лес, Лето"},
+    {target: "МЕ", example: "ме... Медведь, Мел"},
+    {target: "НЕ", example: "не... Небо, Неделя"},
+    {target: "ПЕ", example: "пе... Песок, Перо"},
+    {target: "РЕ", example: "ре... Река, Ремень"},
+    {target: "СЕ", example: "се... Сено, Сеть"},
+    {target: "ТЕ", example: "те... Тесто, Тело"},
+    {target: "ФЕ", example: "фе... Фея, Фестиваль"},
+    {target: "ХЕ", example: "хе... Хек"},
+    {target: "ЦЕ", example: "це... Цепь, Цена (Ц произносится твёрдо)"},
+    {target: "ЧЕ", example: "че... Человек, Черепаха"},
+    {target: "ШЕ", example: "ше... Шея, Шерсть (Ш произносится твёрдо)"},
+    {target: "ЩЕ", example: "ще... Щенок, Щётка"}
+];
+
+const syllablesWithYo = [
+    {target: "БЁ", example: "бё... Берёза, Бёдра"},
+    {target: "ВЁ", example: "вё... Вёсла, Вёдра"},
+    {target: "ГЁ", example: "гё... Гёйзер (редко, чаще в именах)"},
+    {target: "ДЁ", example: "дё... Дёготь, Дёргать"},
+    {target: "ЖЁ", example: "жё... Жёлтый, Жёлудь (Ж произносится твёрдо)"},
+    {target: "ЗЁ", example: "зё... Зёрна, Озёра"},
+    {target: "КЁ", example: "кё... Кёрлинг"},
+    {target: "ЛЁ", example: "лё... Лёд, Лётчик"},
+    {target: "МЁ", example: "мё... Мёд, Мёртвый"},
+    {target: "НЁ", example: "нё... Нёбо, Принёс"},
+    {target: "ПЁ", example: "пё... Пёс, Пёстрый"},
+    {target: "РЁ", example: "рё... Рёв, Берёза"},
+    {target: "СЁ", example: "сё... Сёдла, Нёс"},
+    {target: "ТЁ", example: "тё... Тётя, Тёмный"},
+    {target: "ФЁ", example: "фё... Фёдор"},
+    {target: "ХЁ", example: "хё... Хёк"},
+    {target: "ЧЁ", example: "чё... Чёрный, Чёлка"},
+    {target: "ШЁ", example: "шё... Шёлк, Шёпот (Ш произносится твёрдо)"},
+    {target: "ЩЁ", example: "щё... Щётка, Щёки"}
+];
+
+const syllablesWithYu = [
+    {target: "БЮ", example: "бю... Бюро, Бюст"},
+    {target: "ВЮ", example: "вю... Вьюн, Гравюра"},
+    {target: "ГЮ", example: "гю... Гюйс"},
+    {target: "ДЮ", example: "дю... Дюна, Дюйм"},
+    {target: "ЗЮ", example: "зю... Зюйд"},
+    {target: "КЮ", example: "кю... Кювет"},
+    {target: "ЛЮ", example: "лю... Люк, Любовь"},
+    {target: "МЮ", example: "мю... Мюсли, Мюзикл"},
+    {target: "НЮ", example: "ню... Нюанс"},
+    {target: "ПЮ", example: "пю... Пюре"},
+    {target: "РЮ", example: "рю... Рюкзак, Рюмка"},
+    {target: "СЮ", example: "сю... Сюжет, Сюрприз"},
+    {target: "ТЮ", example: "тю... Тюлень, Тюльпан"},
+    {target: "ФЮ", example: "фю... Фюзеляж"},
+    {target: "ХЮ", example: "хю... Хюгге"},
+    {target: "ЧЮ", example: "чю... встречается редко, в заимствованиях"},
+    {target: "ЩЮ", example: "щю... практически не встречается"}
+];
+
+const syllablesWithYa = [
+    {target: "БЯ", example: "бя... Бязь, Ребята"},
+    {target: "ВЯ", example: "вя... Вяз, Вязать"},
+    {target: "ГЯ", example: "гя... Гяур (редко)"},
+    {target: "ДЯ", example: "дя... Дядя, Дятлы"},
+    {target: "ЗЯ", example: "зя... Зяблик, Нельзя"},
+    {target: "КЯ", example: "кя... Кяхта (редко)"},
+    {target: "ЛЯ", example: "ля... Лягушка, Земля"},
+    {target: "МЯ", example: "мя... Мяч, Мясо"},
+    {target: "НЯ", example: "ня... Няня, Баня"},
+    {target: "ПЯ", example: "пя... Пятно, Пять"},
+    {target: "РЯ", example: "ря... Рябина, Ряд"},
+    {target: "СЯ", example: "ся... Сядет, Бояться"},
+    {target: "ТЯ", example: "тя... Тянуть, Тятя"},
+    {target: "ФЯ", example: "фя... в основном в заимствованиях/именах"},
+    {target: "ХЯ", example: "хя... практически не встречается"},
+    {target: "ЧЯ", example: "чя... по правилам пишется ЧА, но в словарях встречается в транскрипциях"}
+];
+
 export const sel = {
     russianAlphabet,
     digits,
@@ -186,6 +270,10 @@ export const sel = {
     syllablesWithI,
     syllablesWithE,
     syllablesWithY,
+    syllablesWithYe,
+    syllablesWithYo,
+    syllablesWithYu,
+    syllablesWithYa,
 }
 
 function App() {
